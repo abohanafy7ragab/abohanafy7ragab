@@ -7,8 +7,7 @@
 # 💫 About Me:
 I'm a Flutter mobile developer and a Computer Science student at the Higher Institute of Computer Science and Information Systems, Culture and Science City, 6th of October. I completed the Mobile Application (Flutter) diploma at Eraasoft Academy, where I turned my fundamentals into real apps.<br><br>
 I enjoy building clean, well-structured mobile apps and managing state with Cubit. Outside of Flutter, I practice problem solving in C++ on Codeforces and weekly problem sheets, and I have competed in ECPC.<br><br>
-I'm looking to prove myself in the job market and take on freelance projects. I also share what I learn on LinkedIn, in both Arabic and English.<br><br>
-🇪🇬 مطوّر تطبيقات موبايل بـ Flutter وطالب علوم حاسب، بحب أبني تطبيقات نضيفة وأحل مسائل برمجة.
+I'm looking to prove myself in the job market and take on freelance projects. I also share what I learn on LinkedIn.<br>
 
 ![](https://komarev.com/ghpvc/?username=abohanafy7ragab&color=447ff7&label=Visitor+count)
 
@@ -48,7 +47,8 @@ I'm looking to prove myself in the job market and take on freelance projects. I 
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-### ✍️ Random Dev Quote
-<img src="quote.svg" alt="Bjarne Stroustrup quote" width="700">
+### ✍️ Dev Quote
+<h3 align="center"><i>“The most important single aspect of software development is to be clear about what you are trying to build.”</i></h3>
+<p align="center"><b>— Bjarne Stroustrup</b></p>
 <br>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
