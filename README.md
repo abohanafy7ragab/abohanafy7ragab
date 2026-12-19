@@ -10,13 +10,14 @@ I enjoy building clean, well-structured mobile apps and managing state with Cubi
 I'm looking to prove myself in the job market and take on freelance projects. I also share what I learn on LinkedIn, in both Arabic and English.<br><br>
 🇪🇬 مطوّر تطبيقات موبايل بـ Flutter وطالب علوم حاسب، بحب أبني تطبيقات نضيفة وأحل مسائل برمجة.
 
-![](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=447ff7&label=Visitor+count)
+![](https://komarev.com/ghpvc/?username=abohanafy7ragab&color=447ff7&label=Visitor+count)
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 # 🚀 What I'm Working On:
 - 📚 **Bookia** — a Flutter book app built with Cubit (home slider, best sellers, and more).
 - 🎨 **Recipe App** — a 20-screen UI/UX design for a food recipes app in Figma.
+- 🌐 Building my developer portfolio: [abohanafy7ragab.github.io](https://abohanafy7ragab.github.io/)
 - 🧠 Sharpening my C++ problem solving every week.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
@@ -35,15 +36,15 @@ I'm looking to prove myself in the job market and take on freelance projects. I 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&theme=react&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=react&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&theme=react&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.vercel.app/api?username=abohanafy7ragab&theme=react&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=abohanafy7ragab&theme=react&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=abohanafy7ragab&theme=react&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 # 📫 Let's Connect:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME)
-[![Portfolio](https://img.shields.io/badge/Portfolio-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://YOUR_PORTFOLIO_LINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-ragab-bba698402)
+[![Portfolio](https://img.shields.io/badge/Portfolio-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://abohanafy7ragab.github.io/)
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
